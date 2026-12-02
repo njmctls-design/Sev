@@ -1,1 +1,3 @@
-# Sev
+SeveralBotChecker/
+├── Botchecker.py
+└── requirements.txt
